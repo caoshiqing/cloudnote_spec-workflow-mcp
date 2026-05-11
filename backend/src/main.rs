@@ -1,6 +1,11 @@
+mod config;
+mod db;
 mod models;
 mod schema;
 
-fn main() {
-    println!("Hello, world!");
+#[tokio::main]
+async fn main() {
+    let config = config::AppConfig::load().expect("Failed to load configuration");
+    let _pool = db::create_pool(&config.database).await;
+    println!("Server configured at {}:{}", config.server.host, config.server.port);
 }
