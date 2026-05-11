@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+actix-cors = "0.7.1"
+actix-web = "4.13.0"
 argon2 = { version = "0.5.3", features = ["std", "rand"] }
 async-bb8-diesel = "0.2"
 bb8 = "0.8"
