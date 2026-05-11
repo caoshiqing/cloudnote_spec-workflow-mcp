@@ -3,6 +3,7 @@ mod db;
 mod models;
 mod repositories;
 mod schema;
+mod services;
 
 #[tokio::main]
 async fn main() {
