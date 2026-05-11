@@ -1,0 +1,16 @@
+{
+  "id": "snapshot_1778471587684_5evt4qbcu",
+  "approvalId": "approval_1778471587676_mp0ly11fe",
+  "approvalTitle": "CloudNote 产品概述文档",
+  "version": 1,
+  "timestamp": "2026-05-11T03:53:07.684Z",
+  "trigger": "initial",
+  "status": "pending",
+  "content": "# Product Overview\n\n## Product Purpose\nCloudNote 是一个在线云笔记应用，为用户提供跨设备的笔记创建、编辑、组织和同步服务。解决用户在多设备间笔记管理碎片化、数据不同步、格式不统一的痛点。\n\n## Target Users\n- **个人用户**：需要随时随地记录想法、学习笔记、工作备忘的知识工作者\n- **学生群体**：需要整理课堂笔记、学习资料，支持富文本和代码片段\n- **团队协作者**：需要共享笔记、协同编辑的小型团队\n\n用户痛点：\n- 笔记分散在不同设备和应用中，难以统一管理\n- 缺乏良好的组织结构（文件夹、标签、搜索）\n- 离线编辑后同步冲突处理不佳\n- 现有工具对 Markdown 和代码片段支持不够友好\n\n## Key Features\n\n1. **富文本编辑器**：支持 Markdown 编辑与实时预览，代码高亮，图片插入\n2. **笔记组织**：文件夹层级管理、标签系统、全文搜索\n3. **云端同步**：多设备实时同步，离线编辑支持，冲突自动合并\n4. **用户认证**：注册登录、会话管理、安全的数据隔离\n5. **分享协作**：笔记分享链接、权限控制（只读/可编辑）\n\n## Business Objectives\n\n- 构建一个高性能、低延迟的云笔记服务\n- 利用 Rust 后端实现高并发和内存安全\n- 提供流畅的前端编辑体验，降低用户迁移成本\n- 支持未来扩展为团队协作平台\n\n## Success Metrics\n\n- **响应时间**：API 平均响应 < 100ms\n- **同步延迟**：多设备同步延迟 < 2s\n- **可用性**：服务可用率 > 99.9%\n- **用户体验**：编辑器首次加载 < 1.5s\n\n## Product Principles\n\n1. **性能优先**：利用 Rust 的零成本抽象，确保后端高吞吐低延迟\n2. **数据安全**：用户数据加密存储，严格的访问控制和权限隔离\n3. **简洁易用**：界面清晰直观，减少用户认知负担，专注于写作本身\n4. **离线友好**：支持离线编辑，网络恢复后自动同步\n\n## Monitoring & Visibility\n\n- **Dashboard Type**：Web-based 管理后台\n- **Real-time Updates**：WebSocket 实现笔记实时同步和协作光标\n- **Key Metrics Displayed**：存储用量、同步状态、最近编辑记录\n- **Sharing Capabilities**：生成分享链接，支持只读和协作编辑模式\n\n## Future Vision\n\n### Potential Enhancements\n- **AI 辅助**：智能摘要、写作建议、自动标签分类\n- **版本历史**：笔记版本管理，支持回滚和差异对比\n- **插件系统**：支持第三方插件扩展编辑器功能\n- **多格式导出**：PDF、Word、HTML 等格式导出\n- **端到端加密**：可选的端到端加密模式，保护敏感笔记\n",
+  "fileStats": {
+    "size": 2706,
+    "lines": 61,
+    "lastModified": "2026-05-11T03:53:00.584Z"
+  },
+  "comments": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "approval_1778478714104_6f5rr3onx",
+  "title": "用户登录注册 - 任务拆分文档（补充测试任务）",
+  "filePath": ".spec-workflow/specs/user-authentication/tasks.md",
+  "type": "document",
+  "status": "rejected",
+  "createdAt": "2026-05-11T05:51:54.104Z",
+  "category": "spec",
+  "categoryName": "user-authentication",
+  "response": "设计文档中的提到的测试内容有什么用处",
+  "respondedAt": "2026-05-11T05:53:53.624Z"
+}

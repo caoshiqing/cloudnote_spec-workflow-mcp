@@ -1,0 +1,12 @@
+{
+  "id": "approval_1778479051444_y7a19h0kk",
+  "title": "用户登录注册 - 任务拆分文档（移除测试任务）",
+  "filePath": ".spec-workflow/specs/user-authentication/tasks.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2026-05-11T05:57:31.444Z",
+  "category": "spec",
+  "categoryName": "user-authentication",
+  "response": "通过仪表板批准",
+  "respondedAt": "2026-05-11T06:10:09.039Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "approval_1778475902084_kyv1fkojb",
+  "title": "CloudNote 技术架构文档",
+  "filePath": ".spec-workflow/steering/tech.md",
+  "type": "document",
+  "status": "needs-revision",
+  "createdAt": "2026-05-11T05:05:02.084Z",
+  "category": "steering",
+  "categoryName": "steering",
+  "response": "Feedback Summary (1 comments):\n\nSpecific Text Comments:\n1. \"**后端 (Rust)**\n- **Axum**：Web 框架，异步高性能，基于 Tower 生态\n...\": 1.Web框架采用actix_web，使用diesel ORM，要支持多环境配置文件toml\n",
+  "annotations": "{\n  \"decision\": \"needs-revision\",\n  \"comments\": [\n    {\n      \"type\": \"selection\",\n      \"comment\": \"1.Web框架采用actix_web，使用diesel ORM，要支持多环境配置文件toml\",\n      \"timestamp\": \"2026-05-11T05:08:49.329Z\",\n      \"selectedText\": \"**后端 (Rust)**\\n- **Axum**：Web 框架，异步高性能，基于 Tower 生态\\n- **SQLx**：异步 PostgreSQL 驱动，编译时 SQL 检查\\n- **Tokio**：异步运行时\\n- **Serde**：序列化/反序列化\\n- **jsonwebtoken**：JWT 认证\\n- **argon2**：密码哈希\\n- **tower-http**：CORS、日志等中间件\",\n      \"highlightColor\": {\n        \"bg\": \"rgba(255, 235, 59, 0.3)\",\n        \"border\": \"#FFEB3B\",\n        \"name\": \"#ffeb3b\"\n      },\n      \"id\": \"comment_1778476129329_5ipk3cgl4\",\n      \"startOffset\": 208,\n      \"endOffset\": 408\n    }\n  ],\n  \"summary\": \"Feedback Summary (1 comments):\\n\\nSpecific Text Comments:\\n1. \\\"**后端 (Rust)**\\n- **Axum**：Web 框架，异步高性能，基于 Tower 生态\\n...\\\": 1.Web框架采用actix_web，使用diesel ORM，要支持多环境配置文件toml\\n\",\n  \"timestamp\": \"2026-05-11T05:09:04.354Z\"\n}",
+  "respondedAt": "2026-05-11T05:09:04.417Z",
+  "comments": [
+    {
+      "type": "selection",
+      "comment": "1.Web框架采用actix_web，使用diesel ORM，要支持多环境配置文件toml",
+      "timestamp": "2026-05-11T05:08:49.329Z",
+      "selectedText": "**后端 (Rust)**\n- **Axum**：Web 框架，异步高性能，基于 Tower 生态\n- **SQLx**：异步 PostgreSQL 驱动，编译时 SQL 检查\n- **Tokio**：异步运行时\n- **Serde**：序列化/反序列化\n- **jsonwebtoken**：JWT 认证\n- **argon2**：密码哈希\n- **tower-http**：CORS、日志等中间件",
+      "highlightColor": {
+        "bg": "rgba(255, 235, 59, 0.3)",
+        "border": "#FFEB3B",
+        "name": "#ffeb3b"
+      },
+      "id": "comment_1778476129329_5ipk3cgl4",
+      "startOffset": 208,
+      "endOffset": 408
+    }
+  ]
+}

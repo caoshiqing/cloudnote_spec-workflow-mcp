@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/specs/user-authentication/tasks.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2026-05-11T05:46:16.838Z",
+      "trigger": "initial",
+      "approvalId": "approval_1778478376824_xqfpw9ilg",
+      "approvalTitle": "用户登录注册 - 任务拆分文档"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2026-05-11T06:10:09.036Z",
+      "trigger": "approved",
+      "approvalId": "approval_1778479051444_y7a19h0kk",
+      "approvalTitle": "用户登录注册 - 任务拆分文档（移除测试任务）"
+    }
+  ]
+}

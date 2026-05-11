@@ -1,0 +1,43 @@
+{
+  "id": "approval_1778471587676_mp0ly11fe",
+  "title": "CloudNote 产品概述文档",
+  "filePath": ".spec-workflow/steering/product.md",
+  "type": "document",
+  "status": "needs-revision",
+  "createdAt": "2026-05-11T03:53:07.676Z",
+  "category": "steering",
+  "categoryName": "steering",
+  "response": "Feedback Summary (2 comments):\n\nSpecific Text Comments:\n1. \"CloudNote 是一个在线云笔记应用，为用户提供跨设备的笔记创建、编辑、组织和同步服务。解决用户...\": 我只需要在web端使用\n2. \"## Target Users\n- **个人用户**：需要随时随地记录想法、学习笔记、工作备忘的知识...\": 目标用户仅限个人用户即可\n",
+  "annotations": "{\n  \"decision\": \"needs-revision\",\n  \"comments\": [\n    {\n      \"type\": \"selection\",\n      \"comment\": \"我只需要在web端使用\",\n      \"timestamp\": \"2026-05-11T03:54:12.017Z\",\n      \"selectedText\": \"CloudNote 是一个在线云笔记应用，为用户提供跨设备的笔记创建、编辑、组织和同步服务。解决用户在多设备间笔记管理碎片化、数据不同步、格式不统一的痛点\",\n      \"highlightColor\": {\n        \"bg\": \"rgba(255, 235, 59, 0.3)\",\n        \"border\": \"#FFEB3B\",\n        \"name\": \"#ffeb3b\"\n      },\n      \"id\": \"comment_1778471652017_6n3haea8i\",\n      \"startOffset\": 39,\n      \"endOffset\": 116\n    },\n    {\n      \"type\": \"selection\",\n      \"comment\": \"目标用户仅限个人用户即可\",\n      \"timestamp\": \"2026-05-11T03:54:54.160Z\",\n      \"selectedText\": \"## Target Users\\n- **个人用户**：需要随时随地记录想法、学习笔记、工作备忘的知识工作者\\n- **学生群体**：需要整理课堂笔记、学习资料，支持富文本和代码片段\\n- **团队协作者**：需要共享笔记、协同编辑的小型团队\",\n      \"highlightColor\": {\n        \"bg\": \"rgba(255, 235, 59, 0.3)\",\n        \"border\": \"#FFEB3B\",\n        \"name\": \"#ffeb3b\"\n      },\n      \"id\": \"comment_1778471694160_iqds3x5ni\",\n      \"startOffset\": 119,\n      \"endOffset\": 237\n    }\n  ],\n  \"summary\": \"Feedback Summary (2 comments):\\n\\nSpecific Text Comments:\\n1. \\\"CloudNote 是一个在线云笔记应用，为用户提供跨设备的笔记创建、编辑、组织和同步服务。解决用户...\\\": 我只需要在web端使用\\n2. \\\"## Target Users\\n- **个人用户**：需要随时随地记录想法、学习笔记、工作备忘的知识...\\\": 目标用户仅限个人用户即可\\n\",\n  \"timestamp\": \"2026-05-11T03:57:13.438Z\"\n}",
+  "respondedAt": "2026-05-11T03:57:13.490Z",
+  "comments": [
+    {
+      "type": "selection",
+      "comment": "我只需要在web端使用",
+      "timestamp": "2026-05-11T03:54:12.017Z",
+      "selectedText": "CloudNote 是一个在线云笔记应用，为用户提供跨设备的笔记创建、编辑、组织和同步服务。解决用户在多设备间笔记管理碎片化、数据不同步、格式不统一的痛点",
+      "highlightColor": {
+        "bg": "rgba(255, 235, 59, 0.3)",
+        "border": "#FFEB3B",
+        "name": "#ffeb3b"
+      },
+      "id": "comment_1778471652017_6n3haea8i",
+      "startOffset": 39,
+      "endOffset": 116
+    },
+    {
+      "type": "selection",
+      "comment": "目标用户仅限个人用户即可",
+      "timestamp": "2026-05-11T03:54:54.160Z",
+      "selectedText": "## Target Users\n- **个人用户**：需要随时随地记录想法、学习笔记、工作备忘的知识工作者\n- **学生群体**：需要整理课堂笔记、学习资料，支持富文本和代码片段\n- **团队协作者**：需要共享笔记、协同编辑的小型团队",
+      "highlightColor": {
+        "bg": "rgba(255, 235, 59, 0.3)",
+        "border": "#FFEB3B",
+        "name": "#ffeb3b"
+      },
+      "id": "comment_1778471694160_iqds3x5ni",
+      "startOffset": 119,
+      "endOffset": 237
+    }
+  ]
+}

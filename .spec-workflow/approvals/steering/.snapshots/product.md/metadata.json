@@ -1,0 +1,46 @@
+{
+  "filePath": ".spec-workflow/steering/product.md",
+  "currentVersion": 5,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2026-05-11T03:53:07.684Z",
+      "trigger": "initial",
+      "approvalId": "approval_1778471587676_mp0ly11fe",
+      "approvalTitle": "CloudNote 产品概述文档"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2026-05-11T03:57:13.487Z",
+      "trigger": "revision_requested",
+      "approvalId": "approval_1778471587676_mp0ly11fe",
+      "approvalTitle": "CloudNote 产品概述文档"
+    },
+    {
+      "version": 3,
+      "filename": "snapshot-003.json",
+      "timestamp": "2026-05-11T04:00:31.715Z",
+      "trigger": "revision_requested",
+      "approvalId": "approval_1778471921701_nepvuoqzx",
+      "approvalTitle": "CloudNote 产品概述文档（修订版）"
+    },
+    {
+      "version": 4,
+      "filename": "snapshot-004.json",
+      "timestamp": "2026-05-11T05:03:00.009Z",
+      "trigger": "approved",
+      "approvalId": "approval_1778472156141_3537f8604",
+      "approvalTitle": "CloudNote 产品概述文档（修订版2 - 添加PostgreSQL）"
+    },
+    {
+      "version": 5,
+      "filename": "snapshot-005.json",
+      "timestamp": "2026-05-11T05:22:43.758Z",
+      "trigger": "approved",
+      "approvalId": "approval_1778476921803_ijsa7pfhz",
+      "approvalTitle": "CloudNote 产品文档更新 - 添加科技蓝主题"
+    }
+  ]
+}

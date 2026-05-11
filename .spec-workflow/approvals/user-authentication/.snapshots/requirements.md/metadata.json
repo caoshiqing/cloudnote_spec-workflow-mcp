@@ -1,0 +1,22 @@
+{
+  "filePath": ".spec-workflow/specs/user-authentication/requirements.md",
+  "currentVersion": 2,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2026-05-11T05:33:27.760Z",
+      "trigger": "initial",
+      "approvalId": "approval_1778477607746_eqbj6d51f",
+      "approvalTitle": "用户登录注册 - 需求文档"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2026-05-11T05:38:13.275Z",
+      "trigger": "approved",
+      "approvalId": "approval_1778477607746_eqbj6d51f",
+      "approvalTitle": "用户登录注册 - 需求文档"
+    }
+  ]
+}

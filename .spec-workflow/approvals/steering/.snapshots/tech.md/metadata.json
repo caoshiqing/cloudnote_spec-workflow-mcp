@@ -1,0 +1,30 @@
+{
+  "filePath": ".spec-workflow/steering/tech.md",
+  "currentVersion": 3,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2026-05-11T05:05:02.093Z",
+      "trigger": "initial",
+      "approvalId": "approval_1778475902084_kyv1fkojb",
+      "approvalTitle": "CloudNote 技术架构文档"
+    },
+    {
+      "version": 2,
+      "filename": "snapshot-002.json",
+      "timestamp": "2026-05-11T05:09:04.413Z",
+      "trigger": "revision_requested",
+      "approvalId": "approval_1778475902084_kyv1fkojb",
+      "approvalTitle": "CloudNote 技术架构文档"
+    },
+    {
+      "version": 3,
+      "filename": "snapshot-003.json",
+      "timestamp": "2026-05-11T05:12:24.924Z",
+      "trigger": "approved",
+      "approvalId": "approval_1778476268060_6mg0zx7gd",
+      "approvalTitle": "CloudNote 技术架构文档（修订版 - actix_web + Diesel + TOML配置）"
+    }
+  ]
+}
