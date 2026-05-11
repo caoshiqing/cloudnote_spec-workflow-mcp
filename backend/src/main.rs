@@ -1,6 +1,7 @@
 mod config;
 mod db;
 mod models;
+mod repositories;
 mod schema;
 
 #[tokio::main]
