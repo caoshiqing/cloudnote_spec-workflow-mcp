@@ -7,9 +7,11 @@ mod models;
 mod repositories;
 mod schema;
 mod services;
+mod state;
 
 use actix_cors::Cors;
 use actix_web::{web, App, HttpServer};
+use state::AppState;
 
 #[tokio::main]
 async fn main() -> std::io::Result<()> {
@@ -18,7 +20,11 @@ async fn main() -> std::io::Result<()> {
 
     let server_host = app_config.server.host.clone();
     let server_port = app_config.server.port;
-    let jwt_config = app_config.jwt.clone();
+
+    let app_state = AppState {
+        pool,
+        config: app_config,
+    };
 
     println!("Starting server at {}:{}", server_host, server_port);
 
@@ -32,8 +38,7 @@ async fn main() -> std::io::Result<()> {
 
         App::new()
             .wrap(cors)
-            .app_data(web::Data::new(pool.clone()))
-            .app_data(web::Data::new(jwt_config.clone()))
+            .app_data(web::Data::new(app_state.clone()))
             .service(
                 web::scope("/api/auth")
                     .route("/register", web::post().to(handlers::auth::register))

@@ -1,20 +1,18 @@
 use actix_web::{web, HttpResponse};
 use async_bb8_diesel::AsyncConnection;
 
-use crate::db::DbPool;
-use crate::config::JwtConfig;
 use crate::errors::AppError;
 use crate::services::auth::{AuthService, LoginDto, RegisterDto};
+use crate::state::AppState;
 
 pub async fn register(
-    pool: web::Data<DbPool>,
-    jwt_config: web::Data<JwtConfig>,
+    state: web::Data<AppState>,
     body: web::Json<RegisterDto>,
 ) -> Result<HttpResponse, AppError> {
     let dto = body.into_inner();
-    let jwt = jwt_config.get_ref().clone();
+    let jwt = state.config.jwt.clone();
 
-    let conn = pool.get().await.map_err(|e| AppError::InternalError(e.to_string()))?;
+    let conn = state.pool.get().await.map_err(|e| AppError::InternalError(e.to_string()))?;
     let result = conn.run(move |conn| {
         AuthService::register(conn, dto, &jwt)
     }).await;
@@ -26,14 +24,13 @@ pub async fn register(
 }
 
 pub async fn login(
-    pool: web::Data<DbPool>,
-    jwt_config: web::Data<JwtConfig>,
+    state: web::Data<AppState>,
     body: web::Json<LoginDto>,
 ) -> Result<HttpResponse, AppError> {
     let dto = body.into_inner();
-    let jwt = jwt_config.get_ref().clone();
+    let jwt = state.config.jwt.clone();
 
-    let conn = pool.get().await.map_err(|e| AppError::InternalError(e.to_string()))?;
+    let conn = state.pool.get().await.map_err(|e| AppError::InternalError(e.to_string()))?;
     let result = conn.run(move |conn| {
         AuthService::login(conn, dto, &jwt)
     }).await;

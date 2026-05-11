@@ -5,15 +5,16 @@ use uuid::Uuid;
 use backend::config::AppConfig;
 use backend::db::create_pool;
 use backend::handlers::auth;
+use backend::state::AppState;
 
 macro_rules! setup_app {
     () => {{
         let config = AppConfig::load().unwrap();
         let pool = create_pool(&config.database).await;
+        let state = AppState { pool, config };
         test::init_service(
             App::new()
-                .app_data(web::Data::new(pool))
-                .app_data(web::Data::new(config.jwt.clone()))
+                .app_data(web::Data::new(state))
                 .service(
                     web::scope("/api/auth")
                         .route("/register", web::post().to(auth::register))
