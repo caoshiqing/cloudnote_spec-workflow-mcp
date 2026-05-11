@@ -1,9 +1,6 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import Login from "@/pages/Login";
-
-function Register() {
-  return <div>Register Page</div>;
-}
+import Register from "@/pages/Register";
 
 function Home() {
   return <div>Home Page</div>;
