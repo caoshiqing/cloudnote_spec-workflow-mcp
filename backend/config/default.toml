@@ -1,0 +1,16 @@
+[server]
+host = "127.0.0.1"
+port = 8080
+
+[database]
+host = "localhost"
+port = 5432
+username = "db_user"
+password = "db_pass"
+name = "cloudnote_spec-workflow"
+pool_size = 10
+
+[jwt]
+secret = "change-me-in-production"
+expiration_hours = 24
+remember_expiration_hours = 168
